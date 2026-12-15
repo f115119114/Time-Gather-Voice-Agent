@@ -1,0 +1,64 @@
+1
+00:00:00,300 --> 00:00:06,396
+Hello, this is Time Gather Voice Agent, a voice customer service for a board game cafe.
+
+2
+00:00:06,696 --> 00:00:11,496
+The customer voice in this demo is synthetic, made with text-to-speech.
+
+3
+00:00:30,696 --> 00:00:33,312
+First, a price question.
+
+4
+00:00:33,612 --> 00:00:38,676
+The right panel shows what was heard, the tool called, and the time of each step.
+
+5
+00:00:54,250 --> 00:00:56,386
+Now a hard case.
+
+6
+00:00:56,686 --> 00:01:03,142
+Speech recognition wrote Caton, not Catan, but the game tool matches names by sound and spelling.
+
+7
+00:01:03,842 --> 00:01:06,002
+Next, a booking.
+
+8
+00:01:06,302 --> 00:01:10,766
+The agent reads everything back, and books only after a yes.
+
+9
+00:02:18,414 --> 00:02:21,198
+The booking is saved in the database.
+
+10
+00:02:21,498 --> 00:02:24,570
+This is new since my midterm project.
+
+11
+00:02:25,270 --> 00:02:27,430
+Here is how it works.
+
+12
+00:02:27,730 --> 00:02:36,850
+Speech recognition, a language model with eight tools, a SQLite database, RAG search over the shop rules, and speech synthesis.
+
+13
+00:02:37,550 --> 00:02:44,798
+The hardest part is that speech makes input uncertain, so I added fuzzy matching and a read-back before every booking.
+
+14
+00:02:45,098 --> 00:02:50,090
+In thirteen spoken tests, the right tool was chosen thirteen times.
+
+15
+00:02:50,790 --> 00:02:53,166
+It is not real-time yet.
+
+16
+00:02:53,466 --> 00:02:55,482
+Thank you for watching.
+

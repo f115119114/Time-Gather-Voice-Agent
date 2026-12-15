@@ -1,0 +1,128 @@
+1
+00:00:00,300 --> 00:00:06,396
+Hello, this is Time Gather Voice Agent, a voice customer service for a board game cafe.
+
+2
+00:00:06,696 --> 00:00:11,496
+The customer voice in this demo is synthetic, made with text-to-speech.
+
+3
+00:00:12,496 --> 00:00:16,816
+<font color="#FFD54F">Customer: We are four people playing for three hours. How much is it?</font>
+
+4
+00:00:17,216 --> 00:00:18,216
+<font color="#BBBBBB">(sped up: the agent is thinking)</font>
+
+5
+00:00:18,516 --> 00:00:29,796
+<font color="#8FD3FF">Agent: For four people for three hours: NT$720 at the normal price, 10% off for three hours, so you pay NT$648. Welcome to the cafe!</font>
+
+6
+00:00:30,696 --> 00:00:33,312
+First, a price question.
+
+7
+00:00:33,612 --> 00:00:38,676
+The right panel shows what was heard, the tool called, and the time of each step.
+
+8
+00:00:39,676 --> 00:00:41,546
+<font color="#FFD54F">Customer: Do you have Catan?</font>
+
+9
+00:00:41,946 --> 00:00:42,946
+<font color="#BBBBBB">(sped up: the agent is thinking)</font>
+
+10
+00:00:43,246 --> 00:00:53,350
+<font color="#8FD3FF">Agent: Yes, we have Catan. It is a strategy game for 3 to 4 players, NT$60 per hour, and it is available.</font>
+
+11
+00:00:54,250 --> 00:00:56,386
+Now a hard case.
+
+12
+00:00:56,686 --> 00:01:03,142
+Speech recognition wrote Caton, not Catan, but the game tool matches names by sound and spelling.
+
+13
+00:01:03,842 --> 00:01:06,002
+Next, a booking.
+
+14
+00:01:06,302 --> 00:01:10,766
+The agent reads everything back, and books only after a yes.
+
+15
+00:01:11,766 --> 00:01:18,196
+<font color="#FFD54F">Customer: I want a private room next Saturday at 2 p.m., eight people, three hours.</font>
+
+16
+00:01:18,596 --> 00:01:19,596
+<font color="#BBBBBB">(sped up: the agent is thinking)</font>
+
+17
+00:01:19,896 --> 00:01:30,312
+<font color="#8FD3FF">Agent: May I have your name and phone number? I will read the date, time, hours, people and room back to you to confirm.</font>
+
+18
+00:01:31,512 --> 00:01:37,392
+<font color="#FFD54F">Customer: My name is Wang Daming. My phone is 0912 345 678.</font>
+
+19
+00:01:37,792 --> 00:01:38,792
+<font color="#BBBBBB">(sped up: the agent is thinking)</font>
+
+20
+00:01:39,092 --> 00:01:45,409
+<font color="#8FD3FF">Agent: Let me confirm: Mr. Wang Daming, phone 0-9-1-2-3-4-5-6-7-8,</font>
+
+21
+00:01:45,409 --> 00:01:58,364
+<font color="#8FD3FF">December 19 at 2 p.m., three hours, eight people, Misty Hall. Is that correct? If so, please say yes, and I will book it.</font>
+
+22
+00:01:59,564 --> 00:02:02,854
+<font color="#FFD54F">Customer: Yes, that is right. Please book it.</font>
+
+23
+00:02:03,254 --> 00:02:04,254
+<font color="#BBBBBB">(sped up: the agent is thinking)</font>
+
+24
+00:02:04,554 --> 00:02:17,514
+<font color="#8FD3FF">Agent: Booked. Number 1, December 19, 2 to 5 p.m., 8 people. Minimum spend: one drink per person, or NT$100 of drinks.</font>
+
+25
+00:02:18,414 --> 00:02:21,198
+The booking is saved in the database.
+
+26
+00:02:21,498 --> 00:02:24,570
+This is new since my midterm project.
+
+27
+00:02:25,270 --> 00:02:27,430
+Here is how it works.
+
+28
+00:02:27,730 --> 00:02:36,850
+Speech recognition, a language model with eight tools, a SQLite database, RAG search over the shop rules, and speech synthesis.
+
+29
+00:02:37,550 --> 00:02:44,798
+The hardest part is that speech makes input uncertain, so I added fuzzy matching and a read-back before every booking.
+
+30
+00:02:45,098 --> 00:02:50,090
+In thirteen spoken tests, the right tool was chosen thirteen times.
+
+31
+00:02:50,790 --> 00:02:53,166
+It is not real-time yet.
+
+32
+00:02:53,466 --> 00:02:55,482
+Thank you for watching.
+

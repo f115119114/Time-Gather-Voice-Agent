@@ -1,0 +1,15 @@
+[
+  {"id": "hours",      "text": "請問週末的營業時間是幾點？",                         "expect": ["get_shop_info"]},
+  {"id": "parking",    "text": "你們附近有停車位嗎？",                               "expect": ["get_shop_info"]},
+  {"id": "pet",        "text": "我可以帶我的狗進去嗎？",                             "expect": ["search_shop_rules"]},
+  {"id": "food",       "text": "可以帶臭豆腐進去吃嗎？",                             "expect": ["search_shop_rules"]},
+  {"id": "lost",       "text": "我把手機忘在店裡了，你們會幫我保留多久？",           "expect": ["search_shop_rules"]},
+  {"id": "catan",      "text": "店裡有卡坦島可以玩嗎？",                             "expect": ["check_game_status"]},
+  {"id": "catan_en",   "text": "Do you have Catan?",                                  "expect": ["check_game_status"]},
+  {"id": "mixed",      "text": "我想玩 Power Grid，現在有嗎？",                       "expect": ["check_game_status"]},
+  {"id": "fee",        "text": "我們四個人玩三個小時，總共多少錢？",                 "expect": ["calculate_play_fee"]},
+  {"id": "fee_student","text": "我們五個學生玩兩個小時，費用是多少？",               "expect": ["calculate_play_fee"]},
+  {"id": "avail",      "text": "下個星期六下午兩點，八個人要玩三個小時，有包廂嗎？", "expect": ["check_room_availability"]},
+  {"id": "complaint",  "text": "我對服務人員的態度很不滿意，請找店長。",             "expect": ["transfer_to_human"]},
+  {"id": "offtopic",   "text": "明天高雄的天氣怎麼樣？",                             "expect": []}
+]

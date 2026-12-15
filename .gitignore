@@ -1,0 +1,36 @@
+Python cache & virtual environment
+
+pycache/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+Environment variables & Sensitive keys (NEVER upload .env)
+
+.env
+.env.local
+.env.*.local
+
+SQLite Database generated at runtime
+
+*.db
+*.sqlite3
+
+IDE & OS specific files
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+Vector store cache (if ChromaDB or persistent stores are added)
+
+shop_rules_db/
+# Large video work files (upload the finished video to YouTube instead)
+video/rec/
+video/parts/
+video/*.mp4
+video/*.webm
