@@ -4,7 +4,7 @@
 
 **English version:** [README.md](README.md)（評分以英文版為準）
 
-▶ **Demo 影片（2:55）：**
+▶ **Demo 影片（2:56）：**
 
 [![Watch the demo video](https://img.youtube.com/vi/lstquq0PzL4/hqdefault.jpg)](https://www.youtube.com/watch?v=lstquq0PzL4)
 
