@@ -4,7 +4,9 @@
 
 **English version:** [README.md](README.md)（評分以英文版為準）
 
-▶ **Demo 影片：** *（影片上傳後，把連結貼在這裡）*
+▶ **Demo 影片（2:55）：**
+
+[![Watch the demo video](https://img.youtube.com/vi/lstquq0PzL4/hqdefault.jpg)](https://www.youtube.com/watch?v=lstquq0PzL4)
 
 | 語音詢問費用 | 對話式預約包廂 | 語音辨識聽錯遊戲名稱 |
 |---|---|---|

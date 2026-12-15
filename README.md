@@ -4,7 +4,9 @@ A voice customer-service agent for a board game cafe: customers **speak** to ask
 
 **Chinese version:** [README.zh-TW.md](README.zh-TW.md)
 
-▶ **Demo video:** *(paste the link here, see the video section of the term-project guide)*
+▶ **Demo video (2:55):**
+
+[![Watch the demo video](https://img.youtube.com/vi/lstquq0PzL4/hqdefault.jpg)](https://www.youtube.com/watch?v=lstquq0PzL4)
 
 | A fee question by voice | A room booked by conversation | Speech recognition mishears a game name |
 |---|---|---|
